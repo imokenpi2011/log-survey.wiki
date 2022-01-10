@@ -45,6 +45,10 @@ outputfile = report_[date].csv     // 出力ファイル名の定義。[Qx]ブ�
 2022/01/10 19:31:47 2 records found.
 2022/01/10 19:31:47 Success generating report.
 ```
+- 出力対象のログが存在しない場合は下記のログのみ出力され、ファイルは生成されません。
+```
+2022/01/10 19:35:37 Timeout server not found. All green.
+```
 5. 指定したディレクトリ内にcsv形式のレポートが生成されます。
 
 列名はそれぞれ
